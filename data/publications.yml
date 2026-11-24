@@ -7,6 +7,13 @@
 # 자세한 방법은 UPDATE_GUIDE.md 참고.
 # ─────────────────────────────────────────────
 
+- title: "Linear-Time Multivariate Unsupervised Feature Selection Using Nyström-Based Entropy Approximation"
+  authors: "Gyu-Il Kim, Timur Khairulov, Wangduk Seo, Jaesung Lee"
+  venue: Mathematics
+  year: 2026
+  type: journal
+  link: "https://www.mdpi.com/2227-7390/14/21/4057"
+
 - title: "DR-SCA: Directional Encoder Blocks and Semantic-Conditioned Coordinate Attention for UAV Semantic Segmentation"
   authors: "Jihoon Jeong, Wangduk Seo"
   venue: Electronics

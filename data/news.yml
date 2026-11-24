@@ -5,6 +5,10 @@
 # 자세한 방법은 UPDATE_GUIDE.md 참고.
 # ─────────────────────────────────────────────
 
+- date: 2026-11
+  category: paper
+  text: "Mathematics 논문 게재 — Nyström 기반 엔트로피 근사를 이용한 선형 시간 다변량 비지도 특징 선택"
+
 - date: 2026-09
   category: paper
   text: "Electronics 논문 게재 — 정지훈 학부연구생 1저자, DR-SCA: Directional Encoder Blocks and Semantic-Conditioned Coordinate Attention for UAV Semantic Segmentation"
