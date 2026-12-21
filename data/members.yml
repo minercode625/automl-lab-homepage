@@ -55,3 +55,11 @@
   email: kyongmo7477@kyonggi.ac.kr
   github: HJ-Kyoungmo-Kim
   joined: 2026-08
+
+- name: 신우철
+  name_en: Woocheol Shin
+  role: 석사과정
+  interests: [Neural Architecture Search, Model Compression]
+  email: shinwc0410@kyonggi.ac.kr
+  github: woojjeol
+  joined: 2026-09
