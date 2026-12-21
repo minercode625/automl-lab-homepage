@@ -2,7 +2,7 @@
 
 경기대학교 AI컴퓨터공학부 AutoML Lab (서왕덕 교수) 공식 홈페이지.
 
-- **콘텐츠 수정** (멤버·논문·과제·소식): [`UPDATE_GUIDE.md`](UPDATE_GUIDE.md) — 연구실 멤버는 이것만 보면 됩니다
+- **콘텐츠 수정** (멤버·논문·과제·소식·양식): [`UPDATE_GUIDE.md`](UPDATE_GUIDE.md) — 연구실 멤버는 이것만 보면 됩니다
 - **배포·운영**: [`DEPLOY.md`](DEPLOY.md)
 
 ## 구조
@@ -15,7 +15,9 @@
 │   ├── members.yml     #   멤버
 │   ├── publications.yml#   논문·특허
 │   ├── projects.yml    #   연구과제
-│   └── news.yml        #   소식
+│   ├── news.yml        #   소식
+│   └── templates.yml   #   양식 목록
+├── files/templates/    # 양식 파일 (다운로드용)
 └── images/members/     # 멤버 사진
 ```
 

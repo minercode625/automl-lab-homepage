@@ -652,6 +652,21 @@ section {
 }
 .news-body p { font-size: 0.95rem; margin-top: 2px; }
 
+/* ---------- Templates ---------- */
+
+.template-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 32px;
+  padding: 20px 0;
+  border-top: 1px solid var(--card-border);
+}
+.template-item:last-child { border-bottom: 1px solid var(--card-border); }
+.template-item h3 { font-size: 1.02rem; font-weight: 700; }
+.template-item p { font-size: 0.92rem; margin-top: 2px; }
+.template-item a { flex-shrink: 0; font-size: 0.92rem; font-weight: 700; }
+
 /* ---------- Join ---------- */
 
 #join .section-head { text-align: center; margin-left: auto; margin-right: auto; }
@@ -842,6 +857,7 @@ footer {
 }
 
 @media (max-width: 480px) {
+  .template-item { flex-direction: column; align-items: flex-start; }
   .members-grid { grid-template-columns: 1fr 1fr; }
   .member-card { padding: 20px 12px; }
   .avatar, .member-photo { width: 64px; height: 64px; font-size: 1.5rem; }

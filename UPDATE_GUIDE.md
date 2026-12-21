@@ -1,6 +1,6 @@
 # 📝 홈페이지 업데이트 가이드 (연구실 멤버용)
 
-> **여러분이 수정할 곳은 `data/` 폴더의 파일 4개뿐입니다.**
+> **여러분이 수정할 곳은 `data/` 폴더의 파일 5개뿐입니다.**
 > HTML, CSS, JS는 건드릴 필요 없습니다. 파일을 수정하고 저장(commit)하면 1분 안에 홈페이지에 자동 반영됩니다.
 
 | 파일 | 내용 |
@@ -9,6 +9,7 @@
 | `data/publications.yml` | 논문·특허 (논문 게재되면 여기!) |
 | `data/projects.yml` | 연구 과제 |
 | `data/news.yml` | 연구실 소식 (수상, 행사 등) |
+| `data/templates.yml` | 연구실 양식 (발표 자료 등) |
 
 ---
 
@@ -73,6 +74,21 @@
   description: 한 줄 설명.
   status: 진행중           # 진행중 | 완료
 ```
+
+### 새 양식 추가 (`templates.yml` 에 붙여넣기)
+
+1. GitHub 저장소에서 `files/templates` 폴더 열기 → **Add file → Upload files** 로 파일 업로드
+   - 파일명은 영문, 숫자, 하이픈(`-`)만 사용 (예: `weekly-report.docx`)
+   - 저장소가 공개되어 있으므로 **개인정보가 들어간 파일은 올리지 마세요**
+2. `templates.yml` 에 아래 내용 추가
+
+```yaml
+- title: "양식 이름"
+  description: "한 줄 설명"
+  file: files/templates/weekly-report.docx
+```
+
+양식을 고쳤을 때는 같은 파일명으로 다시 업로드하면 됩니다.
 
 ---
 

@@ -222,6 +222,25 @@ function renderNews(list) {
   observeReveals(el);
 }
 
+/* ---------- 양식 ---------- */
+
+function renderTemplates(list) {
+  if (!Array.isArray(list)) throw new Error('양식 목록 형식이 잘못되었습니다 (리스트가 아님)');
+  const el = document.getElementById('template-list');
+  el.innerHTML = list.filter(t => {
+    if (!t || !t.title || !t.file) { console.warn('[templates.yml] title/file 누락 항목 건너뜀:', t); return false; }
+    return true;
+  }).map(t => `
+    <div class="template-item reveal">
+      <div>
+        <h3>${esc(t.title)}</h3>
+        <p class="dim">${esc(t.description || '')}</p>
+      </div>
+      <a href="${esc(t.file)}" download aria-label="${esc(t.title)} 다운로드">다운로드 (${esc(String(t.file).split('.').pop().toUpperCase())})</a>
+    </div>`).join('');
+  observeReveals(el);
+}
+
 /* ---------- 모션 설정 ---------- */
 
 const REDUCED_MOTION = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -442,6 +461,7 @@ async function boot() {
     ['data/publications.yml', renderPublications, 'pub-list'],
     ['data/projects.yml', renderProjects, 'projects-grid'],
     ['data/news.yml', renderNews, 'news-timeline'],
+    ['data/templates.yml', renderTemplates, 'template-list'],
   ];
   await Promise.all(rest.map(([path, render, id]) =>
     loadYaml(path).then(render).catch(err => showDataError(id, err, path))
