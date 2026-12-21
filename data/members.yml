@@ -56,6 +56,14 @@
   github: HJ-Kyoungmo-Kim
   joined: 2026-08
 
+- name: 홍지완
+  name_en: Jiwan Hong
+  role: 학부연구생
+  interests: [Model Compression, Quantization, Optimization]
+  email: vvjiwan@kyonggi.ac.kr
+  github: VVJIWAN
+  joined: 2026-11
+  
 - name: 신우철
   name_en: Woocheol Shin
   role: 석사과정
